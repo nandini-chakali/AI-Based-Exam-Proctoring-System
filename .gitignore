@@ -1,0 +1,33 @@
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+
+# Build files
+build/
+dist/
+
+# Database
+data/*.db
+data/*.sqlite3
+
+# Evidence and generated reports
+evidence/*
+!evidence/.gitkeep
+
+reports/*
+!reports/.gitkeep
+
+# Logs
+*.log
